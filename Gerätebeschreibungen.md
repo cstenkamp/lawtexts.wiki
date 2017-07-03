@@ -25,7 +25,15 @@
 * Portalfräse (+MR, Antrieb, +AwSV Kühlmilch)
 * Tanklager (Antrieb Pumpen, AwSV, Material)
 
+Erklärungen:
++Antrieb bedeutet immer:
 
+     Falls der Antrieb ein Elektromotor ist ==> vermutlich Niederspannungsrichtlinie
 
+     Falls zusätzlich der Elektromotor mit einem Frequenzumrichter angesteuert wird ==> EMV
+
++... badeutet wahrscheinlich
+?... bedeutet möglicherweise
+"    bedeutet: alles aus der Zeile davor
 
 
